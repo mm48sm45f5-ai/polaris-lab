@@ -1,0 +1,14 @@
+# Keep all provider downloads, local builds and personal settings out of source control.
+raw/
+offline/
+dist/
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.venv/
+.env*
+.credentials/
+.openai/
+.DS_Store
+POLARIS-LAB.html
+reproduced.json
